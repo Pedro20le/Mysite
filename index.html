@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>IM COMERCIO & SERVICOS LTDA</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: 22px; /* большой текст */
+            color: #ffffff;
+            background-color: #000000;
+        }
+        .section {
+            padding: 80px 10%;
+        }
+        h1, h2, h3 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+        p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .hero {
+    position: relative;
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0') center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; /* Центр по горизонтали */
+    text-align: center; /* Текст по центру */
+    text-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+}
+        .company {
+            font-family: "Times New Roman", serif;
+            font-weight: 700;
+            font-size: 48px;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 16px 32px;
+            background: #ff0050;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 24px;
+            border-radius: 6px;
+        }
+        .contacts-full {
+            background: url('https://images.unsplash.com/photo-1496307653780-42ee777d4833') center/cover no-repeat;
+            height: 100vh;
+            position: relative;
+        }
+        .contacts-full::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.7);
+        }
+        .contacts-content {
+            position: relative;
+            z-index: 2;
+            padding: 100px 10%;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 600px;
+        }
+        input, textarea {
+            padding: 16px;
+            font-size: 22px;
+            border-radius: 6px;
+            border: none;
+        }
+        button {
+            padding: 18px;
+            background: #ff0050;
+            color: #fff;
+            font-size: 24px;
+            border: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ==================== 1. Главный экран ==================== -->
+<section class="hero">
+    <div class="hero-content">
+        <h1 class="company">IM COMERCIO & SERVICOS LTDA</h1>
+        <h2>Impulsionando conexões financeiras com inovação, precisão e confiança. Nossa empresa atua em soluções de intermediação de crédito e serviços financeiros, oferecendo suporte estratégico para negócios que buscam estabilidade, expansão e eficiência.</h2>
+        <a href="#contatos" class="btn">Contatos</a>
+    </div>
+</section>
+
+<!-- ==================== 2. Про нас ==================== -->
+<section class="section" id="sobre">
+    <h2>Quem Somos de Verdade</h2>
+    <p>A IM COMERCIO & SERVICOS LTDA é uma empresa especializada em atividades relacionadas à intermediação de crédito e serviços financeiros, com atuação focada em facilitar decisões eficientes para empresas e empreendedores. Trabalhamos com análise financeira detalhada, orientação estratégica e soluções sob medida para quem busca crédito de maneira responsável e planejada. Nossa missão é aproximar pessoas, negócios e instituições através de processos claros, seguros e transparentes. Acreditamos em parcerias sólidas e na evolução contínua das relações financeiras.</p>
+</section>
+
+<!-- ==================== 3. Сервисы ==================== -->
+<section class="section" id="servicos">
+    <h2>Nossas Soluções Exclusivas</h2>
+
+    <h3>Intermediação de Crédito Inteligente</h3>
+    <p>Oferecemos suporte completo para empresas e indivíduos que buscam crédito estruturado. Realizamos análises personalizadas e conectamos clientes às instituições adequadas, garantindo condições favoráveis e segurança em cada etapa.</p>
+
+    <h3>Avaliação e Consultoria Financeira</h3>
+    <p>Analisamos o cenário financeiro do cliente e apontamos caminhos claros para otimizar decisões. Nosso foco é trazer clareza, planejamento e visão estratégica para o fortalecimento financeiro de cada negócio.</p>
+
+    <h3>Gestão e Organização de Processos Financeiros</h3>
+    <p>Auxiliamos na organização de documentos, processos e exigências normativas, facilitando a comunicação com instituições financeiras e acelerando aprovações e negociações.</p>
+</section>
+
+<!-- ==================== 4. Преимущества ==================== -->
+<section class="section" id="beneficios">
+    <h2>Por Que Trabalhar Conosco</h2>
+
+    <h3>Atendimento Personalizado e Transparente</h3>
+    <p>Cada cliente recebe atenção exclusiva, com processos explicados de forma clara e objetiva, garantindo confiança em cada passo.</p>
+
+    <h3>Experiência Real no Setor Financeiro</h3>
+    <p>Nossa equipe possui conhecimento aprofundado das rotinas financeiras e das exigências do mercado, trazendo precisão e segurança.</p>
+
+    <h3>Processos Ágeis e Eficientes</h3>
+    <p>Trabalhamos para reduzir burocracias, otimizar etapas e encurtar o caminho entre a análise e a aprovação das operações.</p>
+</section>
+
+<!-- ==================== 5. Наш процесс ==================== -->
+<section class="section" id="processo">
+    <h2>Como Funciona Nosso Caminho</h2>
+
+    <h3>1. Análise Inicial e Entendimento das Necessidades</h3>
+    <p>Coletamos informações e compreendemos o contexto financeiro do cliente para definir a melhor estratégia.</p>
+
+    <h3>2. Conexão com Instituições e Preparação de Documentação</h3>
+    <p>Encaminhamos os dados para parceiros financeiros, organizamos documentos e agilizamos a comunicação.</p>
+
+    <h3>3. Aprovação e Acompanhamento Contínuo</h3>
+    <p>Após a aprovação, acompanhamos o cliente em todas as etapas, garantindo segurança e clareza no processo.</p>
+</section>
+
+<!-- ==================== 6. Контакты (блок на весь экран) ==================== -->
+<section class="contacts-full" id="contatos">
+    <div class="contacts-content">
+        <h2>Entre em Contato Conosco</h2>
+        <p>Estamos prontos para ajudar você a transformar suas oportunidades financeiras em resultados concretos. Fale conosco por e-mail e receba orientação clara, ágil e objetiva para o seu caso.</p>
+        <p>Entre em contato: <strong>box@imcomercioservicos.pro</strong></p>
+        <p>Endereço: <strong>Rua E 280 Lote Sao Pedro II Quadra A 02, 62700-000 Canindé</strong></p>
+    </div>
+</section>
+
+<!-- ==================== 7. Контактная форма ==================== -->
+<section class="section" id="formulario">
+    <h2>Fale Conosco Agora</h2>
+    <p>Preencha o formulário e retornaremos o mais breve possível. Sua solicitação será tratada com prioridade e total confidencialidade.</p>
+
+    <form>
+        <input type="text" placeholder="Seu nome completo">
+        <input type="email" placeholder="Seu e-mail">
+        <textarea rows="5" placeholder="Escreva sua mensagem"></textarea>
+        <button type="submit">Enviar Mensagem</button>
+    </form>
+</section>
+
+</body>
+</html>
